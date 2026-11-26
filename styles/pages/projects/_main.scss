@@ -1,0 +1,66 @@
+.project-intro {
+  .section-title {
+    text-transform: uppercase;
+    order: 0;
+  }
+
+  .project {
+    order: 1;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .text {
+    order: 3;
+  }
+
+  .highlight {
+    order: 2;
+  }
+}
+
+figure {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 13px;
+  }
+
+  figcaption {
+    padding-top: 10px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    opacity: 0.6;
+  }
+}
+
+video {
+  border-radius: 13px;
+}
+
+@media only screen and (min-width: 1024px) {
+  .project-intro {
+    h1 {
+      font-size: 60px;
+      letter-spacing: 3px;
+    }
+
+    .section-title {
+      margin-bottom: 20px;
+    }
+
+    .section-title,
+    .project,
+    .text,
+    .highlight {
+      order: unset;
+    }
+  }
+}

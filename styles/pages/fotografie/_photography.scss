@@ -1,0 +1,45 @@
+.photography {
+  main {
+    section:not(.intro) {
+      .column {
+        flex-direction: column;
+        gap: 1.25rem;
+        
+        .image {
+          img {
+            border-radius: 0.9375rem;
+            margin-bottom: 0.75rem;
+            width: 100%;
+          }
+
+          .text {
+            display: flex;
+            justify-content: space-between;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            font-size: 0.75rem;
+            letter-spacing: 0.0225rem;
+            font-weight: 300;
+
+            .type {
+              text-transform: uppercase;
+              opacity: 0.6;
+            }
+          }
+        }
+      }
+    }
+
+    .intro {
+      h1 {
+        flex-shrink: 0;
+        font-family: "Satoshi", sans-serif;
+        font-size: 0.875rem;
+        letter-spacing: 0.0875rem;
+        text-transform: uppercase;
+        margin: 0;
+        line-height: normal;
+      }
+    }
+  }
+}

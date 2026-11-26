@@ -1,0 +1,56 @@
+.fotografie {
+  overflow: hidden;
+
+  .title {
+    margin-bottom: 1.6rem;
+
+    h2 {
+      font-size: 2.5rem;
+    }
+
+    span {
+      font-weight: 300;
+      font-size: 0.875rem;
+      letter-spacing: 0.02625rem;
+    }
+  }
+
+  p {
+    margin-bottom: 2.5rem;
+  }
+
+  .swiper {
+    margin-top: 60px;
+    overflow: visible;
+
+    .swiper-slide {
+      transition: all 350ms ease;
+      transform: scale(0.9);
+      opacity: 0.5;
+
+      img {
+        box-shadow: 0 0 20px 10px rgba(0, 0, 0, 0.15);
+      }
+
+      &.swiper-slide-active {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+  }
+
+  @media only screen and (min-width: 768px) {
+    .swiper {
+      margin-top: 80px;
+    }
+  }
+}
+
+.bottom-buttons {
+  width: fit-content;
+  gap: 0.6rem;
+
+  a {
+    width: 100%;
+  }
+}

@@ -1,0 +1,13 @@
+body.about {
+  main {
+    padding-inline: 0;
+
+    section {
+      padding-inline: 20px !important;
+
+      &:not(.intro) {
+        padding-inline: 0;
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+#funfacts {
+  .tile {
+    padding: 1.25rem;
+    border-radius: 0.9375rem;
+    background-color: rgba(229, 218, 200, 0.5);
+    height: 100%;
+
+    .top {
+      display: flex;
+      font-size: 0.75rem;
+      font-weight: 300;
+      justify-content: space-between;
+
+      h3 {
+        text-transform: uppercase;
+        letter-spacing: 0.0225rem;
+        font-family: "Satoshi", sans-serif;
+        opacity: 0.6;
+      }
+
+      .side {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        align-items: flex-end;
+
+        span {
+          &:nth-child(2) {
+            opacity: 0.6;
+            position: absolute;
+            top: 100%;
+          }
+        }
+      }
+    }
+
+    .image {
+      padding-block: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+
+      &.artist {
+        img {
+          border-radius: 50%;
+        }
+      }
+
+      &.canvas {
+        border-radius: 0.3125rem;
+        
+        img {
+          border: 10px solid #FFFFFF;
+        }
+      }
+      
+      img {
+        height: 170px;
+        box-shadow: 6px 6px 20px 1px rgba(0, 0, 0, 0.18);
+        border-radius: 0.3125rem;
+      }
+    }
+  }
+}

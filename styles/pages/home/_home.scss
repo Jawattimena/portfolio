@@ -1,0 +1,16 @@
+body.home {
+  .intro {
+    p {
+      margin-bottom: 60px;
+      
+      @media only screen and (min-width: 1024px) {
+        margin-bottom: 40px;
+      }
+    }
+  }
+  section {
+    &:not(#work) {
+      padding-inline: 30px;
+    }
+  }
+}

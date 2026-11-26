@@ -1,0 +1,124 @@
+#experience {
+  .grid {
+    row-gap: 80px;
+  }
+
+  .jobs,
+  .education {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+
+    .section-title {
+      margin-bottom: 1.25rem;
+    }
+  }
+
+  .tile {
+    border-radius: 1rem;
+    padding: 1.25rem;
+    padding-bottom: 4rem;
+    border: 1px solid var(--darkGreen);
+
+    &.active {
+      background-color: var(--darkGreen);
+      color: var(--light);
+    }
+
+    .flex {
+      justify-content: space-between;
+    }
+
+    .left {
+      display: flex;
+      flex-direction: column;
+
+      h3 {
+        font-size: 1rem;
+        font-family: "Satoshi", sans-serif;
+      }
+
+      .function {
+        font-size: 0.875rem;
+        font-weight: 300;
+      }
+
+      .type {
+        font-size: 0.875rem;
+        font-style: italic;
+        opacity: 0.5;
+        font-weight: 300;
+      }
+    }
+
+    .right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      letter-spacing: 0.075rem;
+      font-size: 0.75rem;
+      height: fit-content;
+
+      svg {
+        path {
+          stroke: currentColor;
+        }
+      }
+    }
+  }
+
+  .skills,
+  .character {
+    .section-title {
+      margin-bottom: 2.5rem;
+    }
+
+    .items {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+
+      .item {
+        font-size: 0.875rem;
+        line-height: 1.125rem;
+        font-weight: 300;
+        border: 1px solid currentColor;
+        border-radius: 0.3125rem;
+        padding: 0.4rem 0.9rem;
+      }
+    }
+  }
+
+  @media only screen and (min-width: 1024px) {
+    .tile {
+      padding: 2rem;
+      height: 100%;
+
+      .left {
+        h3 {
+          font-size: 1.25rem;
+        }
+
+        .function,
+        .type {
+          font-size: 1.125rem;
+        }
+      }
+
+      .right {
+        letter-spacing: 0.1125rem;
+        font-size: 1.125rem;
+      }
+    }
+
+    .skills,
+    .character {
+      .items {
+        .item {
+          font-size: 1.25rem;
+          line-height: 1.25rem;
+        }
+      }
+    }
+  }
+}

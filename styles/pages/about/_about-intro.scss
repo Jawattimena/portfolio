@@ -1,0 +1,37 @@
+.intro.about {
+  overflow: hidden;
+  
+  .navigation {
+    margin-block: 20px;
+  }
+
+  h1 {
+    flex-shrink: 0;
+    font-family: "Satoshi", sans-serif;
+    font-size: 0.875rem;
+    letter-spacing: 0.0875rem;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: normal;
+  }
+
+  .swiper {
+    overflow: visible;
+    
+    .swiper-wrapper {
+      margin-bottom: 0;
+    }
+  }
+
+  @media only screen and (min-width: 768px) {
+    .navigation {
+      margin-block: 50px;
+    }
+  }
+
+  @media only screen and (min-width: 1024px) {
+    .navigation {
+      margin-block: 60px;
+    }
+  }
+}

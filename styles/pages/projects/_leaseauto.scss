@@ -1,0 +1,38 @@
+body.leaseauto {
+  .icon-set {
+    .grid {
+      row-gap: 10px;
+    }
+
+    figure {
+      background-color: var(--beige);
+      border-radius: 13px;
+      padding: 40px;
+
+      img {
+        width: 100%;
+        max-width: 350px;
+        margin-inline: auto;
+      }
+    }
+
+    span {
+      font-size: 12px;
+      font-weight: 300;
+      opacity: 0.6;
+      text-transform: uppercase;
+    }
+  }
+
+  @media only screen and (min-width: 768px) {
+    .icon-set {
+      figure {
+        padding: 90px;
+
+        img {
+          max-width: 1150px;
+        }
+      }
+    }
+  }
+}

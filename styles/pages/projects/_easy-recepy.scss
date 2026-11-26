@@ -1,0 +1,61 @@
+body.easy-recepy {
+  .images-grid {
+    row-gap: 5rem;
+
+    .img-block {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+
+      figure {
+        img {
+          height: 400px;
+        }
+      }
+    }
+  }
+
+  .video-block {
+    .video-wrap {
+      padding-block: 2rem;
+      background-color: #eee4d5;
+      border-radius: 13px;
+      margin-bottom: 8px;
+      overflow: hidden;
+
+      video {
+        height: 400px;
+        transform: scale(1.75);
+      }
+    }
+
+    span {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      opacity: 0.6;
+    }
+  }
+
+  @media only screen and (min-width: 1024px) {
+    .images-grid {
+      .img-block {
+        gap: 2.5rem;
+
+        figure {
+          img {
+            height: 700px;
+          }
+        }
+      }
+    }
+
+    .video-block {
+      .video-wrap {
+        video {
+          height: 700px;
+          transform: unset;
+        }
+      }
+    }
+  }
+}

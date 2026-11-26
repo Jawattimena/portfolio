@@ -1,0 +1,54 @@
+body.k-lixer {
+  .project-intro {
+    img {
+      min-height: 350px;
+    }
+  }
+
+  .top-image {
+    height: 100%;
+
+    &.name {
+      .img-wrap {
+        img {
+          max-width: 450px;
+        }
+      }
+    }
+
+    .img-wrap {
+      height: 100%;
+      border-radius: 13px;
+      padding-block: 4rem;
+      background-color: var(--beige);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      img {
+        max-width: 300px;
+        object-fit: contain;
+      }
+    }
+  }
+
+  .packaging {
+    img {
+      height: 420px;
+    }
+  }
+
+  @media only screen and (min-width: 1024px) {
+    .project-intro {
+      img {
+        min-height: 500px;
+      }
+    }
+
+    .packaging {
+      img {
+        height: 475px;
+      }
+    }
+  }
+}

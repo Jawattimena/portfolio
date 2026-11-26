@@ -1,0 +1,42 @@
+body.design {
+  .intro {
+    padding-bottom: 0;
+  }
+
+  section:not(.intro) {
+    .column {
+      flex-direction: column;
+      gap: 1.25rem;
+
+      .block {
+        video,
+        img {
+          border-radius: 0.9375rem;
+          margin-bottom: 0.75rem;
+          width: 100%;
+        }
+
+        h3 {
+          font-size: 0.75rem;
+          letter-spacing: 0.0225rem;
+          font-weight: 300;
+          text-transform: uppercase;
+          opacity: 0.6;
+          font-family: "Satoshi", sans-serif;
+        }
+      }
+    }
+  }
+
+  .intro {
+    h1 {
+      flex-shrink: 0;
+      font-family: "Satoshi", sans-serif;
+      font-size: 0.875rem;
+      letter-spacing: 0.0875rem;
+      text-transform: uppercase;
+      margin: 0;
+      line-height: normal;
+    }
+  }
+}

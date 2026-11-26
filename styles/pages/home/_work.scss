@@ -1,0 +1,145 @@
+#work {
+  overflow: hidden;
+
+  .tile {
+    border-radius: 1.25rem;
+    color: var(--darkGreen);
+    border: 1px solid var(--lightGreen);
+    row-gap: 0;
+    position: relative;
+    padding: 10px;
+
+    &:not(.progress) {
+      color: var(--light);
+      background: linear-gradient(
+        0deg,
+        #000804 0%,
+        #02462e 66.57%,
+        #108059 100%
+      );
+    }
+
+    &.selamat-jalan {
+      img {
+        object-position: left;
+      }
+    }
+
+    a {
+      &:not(.btn) {
+        position: absolute;
+        inset: 0;
+
+        &:hover {
+          ~ .text {
+            .btn {
+              svg {
+                transform: translateX(0.25rem);
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .text {
+      padding: 2.25rem 0.75rem;
+
+      .subtitle {
+        opacity: 0.6;
+        margin-bottom: 0.6rem;
+        gap: 1rem;
+        font-size: 0.75rem;
+        font-weight: 300;
+        letter-spacing: 0.0225rem;
+
+        span {
+          display: block;
+          color: currentColor;
+          text-transform: uppercase;
+        }
+      }
+
+      h3 {
+        font-size: 2.5rem;
+        color: currentColor;
+        margin-bottom: 2.5rem;
+        letter-spacing: 0.125rem;
+      }
+
+      p {
+        color: currentColor;
+        margin-bottom: 2.5rem;
+        line-height: 2rem;
+        font-weight: 300;
+      }
+    }
+
+    img {
+      border-radius: 13px;
+      width: 100%;
+      height: 100%;
+    }
+  }
+}
+
+@media only screen and (max-width: 1023px) {
+  #work {
+    .tile {
+      .text {
+        order: -1;
+        padding-bottom: 0;
+
+        h3 {
+          margin-bottom: 22px;
+        }
+      }
+
+      .btn {
+        transform: translateY(18px);
+        padding: 9px 15px;
+        border-radius: 10px;
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+  #work {
+    .tile {
+      &.alt {
+        .text {
+          padding-left: 12px;
+          padding-right: 0;
+        }
+      }
+
+      .text {
+        padding-block: 5rem;
+        padding-left: 0;
+        padding-right: 12px;
+
+        .subtitle {
+          margin-bottom: 1.25rem;
+        }
+
+        h3 {
+          font-size: 3.125rem;
+          margin-bottom: 5rem;
+          line-height: 3.125rem;
+          letter-spacing: 0.15625rem;
+        }
+
+        p {
+          margin-bottom: 40px;
+        }
+      }
+
+      img {
+        aspect-ratio: 5 / 4;
+        object-fit: cover;
+        object-position: center;
+      }
+    }
+  }
+}

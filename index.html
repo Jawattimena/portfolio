@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio van Joshua Wattimena</title>
+    <meta
+      name="description"
+      content="Portfolio van Joshua Wattimena – UX/UI Designer uit Nederland. Bekijk mijn projecten, werkervaring en vaardigheden."
+    />
+    <!-- Open Graph Meta Tags -->
+    <meta
+      property="og:title"
+      content="Joshua Wattimena | Portfolio | UX/UI Design & Web Development"
+    />
+    <meta
+      property="og:description"
+      content="Bekijk het portfolio van Joshua Wattimena. UX/UI Designer en Web Developer uit Nederland."
+    />
+    <meta
+      property="og:image"
+      content="https://joshuawattimena.nl/img/logo.svg"
+    />
+    <meta property="og:url" content="https://joshuawattimena.nl" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Joshua Wattimena | Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Bekijk het portfolio van Joshua Wattimena. UX/UI Designer."
+    />
+    <meta
+      name="twitter:image"
+      content="https://joshuawattimena.nl/img/logo.svg"
+    />
+
+    <script src="./js/animations.js"></script>
+    <link rel="icon" type="image/x-icon" href="./img/logo.svg" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Joshua Wattimena",
+        "url": "https://joshuawattimena.nl",
+        "sameAs": ["https://www.linkedin.com/in/joshua-wattimena-1a5b022b7/"]
+      }
+    </script>
+  </head>
+  <body class="home">
+    <script src="./js/index.js"></script>
+
+    <header class="px-6">
+      <div class="container">
+        <div class="flex justify-between items-center">
+          <a href="/" class="logo">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="30"
+              height="21"
+              viewBox="0 0 30 21"
+              fill="none"
+            >
+              <path
+                d="M29.2682 2.36472C29.2146 1.46393 28.6443 0.769287 27.9582 0.769287C27.2721 0.769287 26.7018 1.46393 26.6482 2.36472L26.1358 10.8501H25.0209L24.5085 2.36472C24.4549 1.46393 23.8845 0.769287 23.1984 0.769287C22.5123 0.769287 21.942 1.46393 21.8884 2.36472L21.376 10.8501H20.2611L19.7487 2.36472C19.6951 1.46393 19.1247 0.769287 18.4387 0.769287C17.7526 0.769287 17.1822 1.46393 17.1286 2.36472L16.6162 10.8501H18.9982L19.5107 19.3356C19.5643 20.2363 20.1346 20.931 20.8207 20.931C21.5068 20.931 22.0771 20.2363 22.1307 19.3356L22.6431 10.8501H23.758L24.2705 19.3356C24.3241 20.2363 24.8944 20.931 25.5805 20.931C26.2666 20.931 26.8369 20.2363 26.8905 19.3356L27.4029 10.8501H29.785L29.2725 2.36472H29.2682Z"
+                fill="#19372C"
+              />
+              <path
+                d="M12.661 2.36472C12.6074 1.46393 12.0378 0.769287 11.3526 0.769287C10.6673 0.769287 10.0977 1.46393 10.0442 2.36472L9.5324 10.8501H7.15332L7.66511 19.3356C7.71865 20.2363 8.28825 20.931 8.9735 20.931C9.65874 20.931 10.2283 20.2363 10.2819 19.3356L10.7937 10.8501H11.9072L12.419 19.3356C12.4725 20.2363 13.0421 20.931 13.7274 20.931C14.4126 20.931 14.9822 20.2363 15.0357 19.3356L15.5475 10.8501H13.1685L12.6567 2.36472H12.661Z"
+                fill="#19372C"
+              />
+              <path
+                d="M4.19656 0.769287C3.51176 0.769287 2.94251 1.46393 2.88901 2.36472L2.37755 10.8501H0L0.511463 19.3356C0.564963 20.2363 1.13421 20.931 1.81901 20.931C2.50381 20.931 3.07305 20.2363 3.12655 19.3356L3.63802 10.8501H6.01557L5.50411 2.36472C5.45061 1.46393 4.88136 0.769287 4.19656 0.769287Z"
+                fill="#19372C"
+              />
+            </svg>
+          </a>
+
+          <div class="nav-items">
+            <ul class="flex gap-12">
+              <li>
+                <a href="#work">WERK</a>
+              </li>
+              <li>
+                <a href="/over-mij.html">OVER MIJ</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro px-6">
+        <div class="container">
+          <div class="grid grid-cols-4 lg:grid-cols-6 gap-12">
+            <div
+              data-animation="fade-in"
+              data-animation-duration="1200"
+              class="tagline col-span-4 lg:col-span-6 xl:row-start-1"
+            >
+              <div class="wrap flex items-center gap-3">
+                <div class="shrink-0 items-center flex gap-3">
+                  <div class="emoji">👋</div>
+                  Hallo, ik ben
+                </div>
+                <hr />
+              </div>
+            </div>
+            <div
+              data-animation="fade-right"
+              data-animation-duration="900"
+              data-animation-delay="200"
+              class="col-span-4 xl:col-span-3 xl:row-start-2 lg:col"
+            >
+              <h1 class="uppercase">Joshua Wattimena</h1>
+            </div>
+            <div
+              data-animation="fade-down"
+              data-animation-duration="900"
+              data-animation-delay="600"
+              class="col-span-4 xl:col-span-3 xl:row-start-3 lg:col"
+            >
+              <p>
+                Ik ben <strong>23 Jaar</strong> en studeer momenteel aan de
+                <strong>Hogeschool van Amsterdam</strong>. Ik doe de opleiding
+                <strong>CMD (Communicatie Multimedia Design)</strong> voor de
+                bachelor of Aplied Science.
+              </p>
+            </div>
+            <div
+              data-animation="fade-down"
+              data-animation-duration="900"
+              data-animation-delay="1000"
+              class="navigation col-span-4"
+            >
+              <span class="nav-title">WAAR TE BEGINNEN</span>
+              <ul>
+                <li>
+                  <a href="/over-mij.html#funfacts">
+                    <span>🤠</span>
+                    Leuke feitjes over mij
+                  </a>
+                </li>
+                <li>
+                  <a href="/over-mij.html#experience">
+                    <span>💼</span>
+                    Werk en opleiding geschiedenis
+                  </a>
+                </li>
+                <li>
+                  <a href="/over-mij.html#skills">
+                    <span>🎓</span>
+                    Vaardigheden
+                  </a>
+                </li>
+                <li>
+                  <a href="#work">
+                    <span>🗃️</span>
+                    Mijn werk
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="work">
+        <div class="container">
+          <div class="grid grid-cols-4 lg:grid-cols-6 gap-12">
+            <div
+              data-animation="fade-in"
+              data-animation-duration="900"
+              class="section-title col-span-4 lg:col-span-6 px-6 lg:px-0"
+            >
+              <div class="flex items-center gap-4">
+                <h2>MIJN WERK</h2>
+                <hr />
+              </div>
+            </div>
+
+            <div
+            class="col-span-4 lg:col-span-6 grid grid-cols-subgrid tile progress"
+            data-animation="fade-up"
+            data-animation-duration="900"
+          >
+            
+            <div class="col-span-4">
+              <img
+                src="./img/diejongens/diejongenswebsite_home.png"
+                alt="x"
+              />
+            </div>
+            <div class="text col-span-4 lg:col-span-2">
+              <div class="subtitle flex justify-between">
+                <span>In progress...</span>
+                <span></span>
+              </div>
+              <h3>Minor Webdesign and Development</h3>
+              <p class="hidden lg:block">
+                Tijdens de minor Webdesign and Development leer ik interactieve toepassingen bouwen met HTML, CSS en JavaScript. 
+                Ik leer over browsers, het real-time web, performance, usability, versiebeheer, testen, responsive design en meer.
+              </p>
+             <div class="btn progress">
+                In progress
+                
+              </div>
+            </div>
+          </div>
+
+            <div
+            class="col-span-4 lg:col-span-6 grid grid-cols-subgrid tile alt "
+            data-animation="fade-up"
+            data-animation-duration="900"
+          >
+            <a href="/projecten/tamagotchi/tamagotchi.html" target="_blank" rel="noopener noreferrer"></a>
+            <div class="text col-span-4 lg:col-span-2">
+              <div class="subtitle flex justify-between">
+                <span>HTML / CSS / JavaScript</span>
+                <span>01</span>
+              </div>
+              <h3>Tamagotchi</h3>
+              <p class="hidden lg:block">
+                Tijdens dit project hebben we voor het eerst kennis mogen maken met JavaScript. We hebben daarom de opdracht gekregen om in JavaScript om een tamagotchi te maken.
+              </p>
+              <div class="btn primary">
+                BEKIJKEN TAMAGOTCHI
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="10"
+                  height="11"
+                  viewBox="0 0 10 11"
+                  fill="none"
+                >
+                  <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#FFF8ED" />
+                  <path d="M8.5 5.5H0" stroke="#FFF8ED" />
+                </svg>
+              </div>
+            </div>
+            <div class="col-span-4">
+              <img
+                src="./img/tamagotchi/tamagotchi-frontpage.png" 
+                alt="Tamagotchi van een kampvuur"
+              />
+            </div>
+          </div>
+
+            <div
+            class="col-span-4 lg:col-span-6 grid grid-cols-subgrid tile"
+            data-animation="fade-up"
+            data-animation-duration="900"
+          >
+            <a href="/projecten/lampie-john.html"></a>
+            <div class="col-span-4">
+              <img
+                src="./img/lampie-john/lampie-john-frontpage.png"
+                alt="Product afbeelding van lampie John"
+              />
+            </div>
+            <div class="text col-span-4 lg:col-span-2">
+              <div class="subtitle flex justify-between">
+                <span>Product design / Techniesch tekenen</span>
+                <span>02</span>
+              </div>
+              <h3>Lampie John</h3>
+              <p class="hidden lg:block">
+                Voor dit project was het de bedoeling dat wij een lamp gingen ontwerpen met duurzame materialen. 
+                Daarnaast was het de bedoeling dat een ander jou lamp ook zou kunnen maken door middel van een handleiding. 
+              </p>
+              <div class="btn primary">
+                BEKIJKEN
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="10"
+                  height="11"
+                  viewBox="0 0 10 11"
+                  fill="none"
+                >
+                  <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#FFF8ED" />
+                  <path d="M8.5 5.5H0" stroke="#FFF8ED" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-span-4 lg:col-span-6 grid grid-cols-subgrid tile alt"
+            data-animation="fade-up"
+            data-animation-duration="900"
+          >
+            <a href="/projecten/basiswebsite/ikea.html" target="_blank" rel="noopener noreferrer" onclick="openVenster()"></a>
+            <div class="text col-span-4 lg:col-span-2">
+              <div class="subtitle flex justify-between">
+                <span>HTML / CSS / JavaScript</span>
+                <span>03</span>
+              </div>
+              <h3>Ikea website</h3>
+              <p class="hidden lg:block">
+                Bij dit project was het de bedoeling dat je een bestaande website 1 op 1 na ging maken. Vervolgens konden we de keuze maken om het responsive te maken of een stukje javaScript te schrijven. Ik koos voor JavaScript!
+              </p>
+              <div class="btn primary">
+                BEKIJK WEBSITE
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="10"
+                  height="11"
+                  viewBox="0 0 10 11"
+                  fill="none"
+                >
+                  <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#FFF8ED" />
+                  <path d="M8.5 5.5H0" stroke="#FFF8ED" />
+                </svg>
+              </div>
+            </div>
+            <div class="col-span-4">
+              <img
+                src="./img/ikea/ikea-frontpage.png" 
+                alt="De mobiel website van Ikea"
+              />
+            </div>
+          </div>
+
+            <div
+              class="col-span-4 lg:col-span-6 grid grid-cols-subgrid tile"
+              data-animation="fade-up"
+              data-animation-duration="900"
+            >
+            <a href="/projecten/the-silver-mountain.html"></a>
+              <div class="col-span-4">
+                <img
+                  src="./img/tsm/tsm-frontpage.png"
+                  alt="The silvermountain checkout scherm op laptop en telefoon"
+                />
+              </div>
+              <div class="text col-span-4 lg:col-span-2">
+                <div class="subtitle flex justify-between">
+                  <span>UX/UI Design / CRO-optimalisatie</span>
+                  <span>04</span>
+                </div>
+                <h3>The Silver Mountain</h3>
+                <p class="hidden lg:block">
+                  Ik heb 10 weken stage gelopen bij Silver Mountain, waar ik samen met Ivo de Vink het 
+                  checkout-systeem mocht herontwerpen. Na uitgebreid onderzoek naar de best practices 
+                  op het gebied van conversie-optimalisatie, kwam ik tot dit ontwerp.
+                </p>
+                <div class="btn primary">
+                  BEKIJKEN
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="10"
+                    height="11"
+                    viewBox="0 0 10 11"
+                    fill="none"
+                  >
+                    <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#FFF8ED" />
+                    <path d="M8.5 5.5H0" stroke="#FFF8ED" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="col-span-4 lg:col-span-6 grid grid-cols-subgrid tile alt"
+              data-animation="fade-up"
+              data-animation-duration="900"
+            >
+              <a href="/projecten/deel-de-duif.html"></a>
+              <div class="text col-span-4 lg:col-span-2">
+                <div class="subtitle flex justify-between">
+                  <span>Visual Design</span>
+                  <span>05</span>
+                </div>
+                <h3>Deel de duif</h3>
+                <p class="hidden lg:block">
+                  Ik heb deze website samen ontworpen voor de stichting Deel de Duif, 
+                  een project dat ik samen met een vriend heb gerealiseerd.
+                </p>
+                <div class="btn primary">
+                  BEKIJKEN
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="10"
+                    height="11"
+                    viewBox="0 0 10 11"
+                    fill="none"
+                  >
+                    <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#FFF8ED" />
+                    <path d="M8.5 5.5H0" stroke="#FFF8ED" />
+                  </svg>
+                </div>
+              </div>
+              <div class="col-span-4">
+                <img
+                  src="./img/deeldeduif/deeldeduif_home.png"
+                  alt="Deel de duif website"
+                />
+              </div>
+            </div>
+
+            <div
+              class="col-span-4 lg:col-span-6 grid grid-cols-subgrid tile selamat-jalan"
+              data-animation="fade-up"
+              data-animation-duration="900"
+            >
+              <a href="/projecten/selamat-jalan.html"></a>
+              <div class="col-span-4">
+                <img
+                  src="./img/passie/selamat-jalan-00.png"
+                  alt="Selamat Jalan spel"
+                />
+              </div>
+              <div class="text col-span-4 lg:col-span-2">
+                <div class="subtitle flex justify-between">
+                  <span>Game design / Graphic Design / Product Design</span>
+                  <span>06</span>
+                </div>
+                <h3>Selamat Jalan</h3>
+                <p class="hidden lg:block">
+                  In dit project was het de bedoeling dat we een product
+                  ontwikkelde over een gedeelde passie binnen het team. Hierbij
+                  moesten we rekening houden met Inclusiviteit, Diversiteit en
+                  Duurzaamheid.
+                </p>
+                <div class="btn primary">
+                  BEKIJKEN
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="10"
+                    height="11"
+                    viewBox="0 0 10 11"
+                    fill="none"
+                  >
+                    <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#FFF8ED" />
+                    <path d="M8.5 5.5H0" stroke="#FFF8ED" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="col-span-4 lg:col-span-6 grid grid-cols-subgrid tile alt"
+              data-animation="fade-up"
+              data-animation-duration="900"
+            >
+              <a href="/projecten/easy-recepy.html"></a>
+              <div class="text col-span-4 lg:col-span-2">
+                <div class="subtitle flex justify-between">
+                  <span>UX/UI design / UX/UI Research </span>
+                  <span>07</span>
+                </div>
+                <h3>Easy Recepy</h3>
+                <p class="hidden lg:block">
+                  Heel Holland Kookt is een project dat ik vanuit school heb
+                  gekregen. Ik heb de opdracht gekregen om een kookapp te maken
+                  waarin de gebruiker eenvoudig de benodigde ingrediënten kan
+                  zien en de bereidingswijze kan volgen.
+                </p>
+                <div class="btn primary">
+                  BEKIJKEN
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="10"
+                    height="11"
+                    viewBox="0 0 10 11"
+                    fill="none"
+                  >
+                    <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#FFF8ED" />
+                    <path d="M8.5 5.5H0" stroke="#FFF8ED" />
+                  </svg>
+                </div>
+              </div>
+              <div class="col-span-4">
+                <img
+                  src="./img/easyrecepy/easyrecepy_00.png"
+                  alt="Easy Recepy ontwerp"
+                />
+              </div>
+            </div>
+
+            <!-- <div
+              class="col-span-4 lg:col-span-6 grid grid-cols-subgrid tile"
+              data-animation="fade-up"
+              data-animation-duration="900"
+            >
+              <a href="/projecten/leaseauto.html"></a>
+              <div class="col-span-4">
+                <img
+                  src="./img/leaseauto/leaseauto_home.png"
+                  alt="leasauto.nl website"
+                />
+              </div>
+              <div class="text col-span-4 lg:col-span-2">
+                <div class="subtitle flex justify-between">
+                  <span>Visual Design / Icon Design</span>
+                  <span>05</span>
+                </div>
+                <h3>leasauto.nl</h3>
+                <p class="hidden lg:block">
+                  In dit project was het de bedoeling dat we een product
+                  ontwikkelde over een gedeelde passie binnen het team. Hierbij
+                  moesten we rekening houden met Inclusiviteit, Diversiteit en
+                  Duurzaamheid.
+                </p>
+                <div class="btn primary">
+                  BEKIJKEN
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="10"
+                    height="11"
+                    viewBox="0 0 10 11"
+                    fill="none"
+                  >
+                    <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#FFF8ED" />
+                    <path d="M8.5 5.5H0" stroke="#FFF8ED" />
+                  </svg>
+                </div>
+              </div>
+            </div> -->
+
+            <!-- <div
+              class="col-span-4 lg:col-span-6 grid grid-cols-subgrid tile alt"
+              data-animation="fade-up"
+              data-animation-duration="900"
+            >
+              <a href="/projecten/k-lixer.html"></a>
+              <div class="text col-span-4 lg:col-span-2">
+                <div class="subtitle flex justify-between">
+                  <span>Graphic design / Illustration</span>
+                  <span>06</span>
+                </div>
+                <h3>K-Lixer</h3>
+                <p class="hidden lg:block">
+                  Dit project heb ik gemaakt tijdens mijn tweede jaar Grafisch
+                  Ontwerp aan het Grafisch Lyceum Utrecht. Wij kregen de
+                  opdracht om een huisstijl te ontwerpen voor het drankje
+                  K-lixer.
+                </p>
+                <div class="btn primary">
+                  BEKIJKEN
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="10"
+                    height="11"
+                    viewBox="0 0 10 11"
+                    fill="none"
+                  >
+                    <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#FFF8ED" />
+                    <path d="M8.5 5.5H0" stroke="#FFF8ED" />
+                  </svg>
+                </div>
+              </div>
+              <div class="col-span-4">
+                <img
+                  loading="lazy"
+                  src="./img/klixer/k-lixer-00.png"
+                  alt="K-Lixer verpakking"
+                />
+              </div>
+            </div>
+             -->
+          </div>
+        </div>
+      </section>
+
+      <section class="fotografie">
+        <div class="container">
+          <div
+            data-animation="fade-in"
+            data-animation-duration="900"
+            class="title"
+          >
+            <div class="flex items-center gap-4">
+              <h2>Fotografie</h2>
+              <hr />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-4 lg:grid-cols-6 gap-12">
+            <div class="col-span-4 lg:col-span-3">
+              <p
+                data-animation="fade-up"
+                data-animation-duration="900"
+                data-animation-delay="200"
+              >
+              In mijn vrije tijd vind ik het leuk om te fotograferen. 
+              Dit doe ik soms met een digitale camera, soms met een analoge 
+              camera en soms gewoon met mijn telefoon.
+              </p>
+              <a
+                data-animation="fade-up"
+                data-animation-duration="900"
+                data-animation-delay="200"
+                href="/fotografie.html"
+                class="btn primary"
+              >
+                MEER FOTOGRAFIE BEKIJKEN
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="10"
+                  height="11"
+                  viewBox="0 0 10 11"
+                  fill="none"
+                >
+                  <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#19372C" />
+                  <path d="M8.5 5.5H0" stroke="#19372C" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div
+            data-animation="fade-left"
+            data-animation-duration="900"
+            data-animation-delay="200"
+            class="col-span-4 lg:col-span-6"
+          >
+            <div class="swiper photo">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img
+                    src="./img/fotografie/nature/natuurfotografie_01.PNG"
+                    alt="Fotografie"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    src="./img/fotografie/architecture/arichtictuurfotografie_01.jpg"
+                    alt="Fotografie"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    src="./img/fotografie/vehicles/voertuigfotografie_04.jpg"
+                    alt="Fotografie"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    src="./img/fotografie/architecture/arichtictuurfotografie_14.png"
+                    alt="Fotografie"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    src="./img/fotografie/architecture/arichtictuurfotografie_06.jpg"
+                    alt="Fotografie"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    src="./img/fotografie/nature/natuurfotografie_09.png"
+                    alt="Fotografie"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    src="./img/fotografie/street/straatfotografie_08.png"
+                    alt="Fotografie"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    src="./img/fotografie/vehicles/voertuigfotografie_01.png"
+                    alt="Fotografie"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    src="./img/fotografie/nature/natuurfotografie_10.png"
+                    alt="Fotografie"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    src="./img/fotografie/street/straatfotografie_03.jpg"
+                    alt="Fotografie"
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-bottom">
+                <div class="swiper-scrollbar"></div>
+                <span class="active-slide">1</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="design">
+        <div class="container">
+          <div class="title">
+            <div
+              data-animation="fade-in"
+              data-animation-duration="900"
+              class="flex items-center gap-4"
+            >
+              <h2>3D Design</h2>
+              <hr />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-4 lg:grid-cols-6 gap-12">
+            <div class="col-span-4 lg:col-span-3">
+              <p
+                data-animation="fade-up"
+                data-animation-duration="900"
+                data-animation-delay="200"
+              >
+              Ik vind 3D-ontwerp erg interessant en ik wil er ook graag meer over leren. Dit is wat ik tot nu toe heb kunnen maken.
+              </p>
+              <a
+                data-animation="fade-up"
+                data-animation-duration="900"
+                data-animation-delay="200"
+                href="/design.html"
+                class="btn primary"
+              >
+                MEER 3D DESIGN BEKIJKEN
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="10"
+                  height="11"
+                  viewBox="0 0 10 11"
+                  fill="none"
+                >
+                  <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#19372C" />
+                  <path d="M8.5 5.5H0" stroke="#19372C" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div
+            data-animation="fade-left"
+            data-animation-duration="900"
+            data-animation-delay="200"
+            class="col-span-4 lg:col-span-6"
+          >
+            <div class="swiper design">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <video autoplay muted loop>
+                    <source src="./img/3d/3D_01.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <div class="swiper-slide">
+                  <video autoplay muted loop>
+                    <source src="./img/3d/3D_03.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    loading="lazy"
+                    src="./img/3d/3D_05.png"
+                    alt="3D Design"
+                  />
+                </div>
+                <div class="swiper-slide">
+                  <img
+                    loading="lazy"
+                    src="./img/3d/3D_06.png"
+                    alt="3D Design"
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-bottom">
+                <div class="swiper-scrollbar"></div>
+                <span class="active-slide">1</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div
+        data-animation="fade-up"
+        data-animation-duration="900"
+        data-animation-delay="200"
+        class="bottom-buttons flex flex-col mx-auto"
+      >
+        <a href="/over-mij.html" class="btn secondary">
+          <img loading="lazy" src="./img/jos-btn-img.png" alt="Over mij" />
+          Wat weten over mij?
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="10"
+            height="11"
+            viewBox="0 0 10 11"
+            fill="none"
+          >
+            <path d="M4.875 1L8.875 5.5L4.875 10" stroke="#19372C" />
+            <path d="M8.5 5.5H0" stroke="#19372C" />
+          </svg>
+        </a>
+
+        <a href="#" class="btn primary arrow-up">
+          NEHH! TERUG NAAR BOVEN
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="11"
+            height="10"
+            viewBox="0 0 11 10"
+            fill="none"
+          >
+            <path d="M1 5.0625L5.5 1.0625L10 5.0625" stroke="#19372C" />
+            <path d="M5.5 1.4375L5.5 9.9375" stroke="#19372C" />
+          </svg>
+        </a>
+      </div>
+    </main>
+  </body>
+</html>

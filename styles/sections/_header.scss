@@ -1,0 +1,64 @@
+header {
+  background-color: rgba(236, 236, 227, 0.8);
+  backdrop-filter: blur(5px);
+  position: sticky;
+  width: 100%;
+  max-width: calc(100vw - 40px);
+  top: 40px;
+  border-radius: 1.5rem;
+  margin-inline: auto;
+  z-index: 1;
+
+  .container {
+    max-width: 1328px;
+    margin-inline: auto;
+  }
+
+  .logo {
+    z-index: 2;
+    transition: transform 350ms ease;
+
+    &:hover {
+      transform: scale(1.15);
+    }
+  }
+
+  ul {
+    li {
+      display: flex;
+      
+      a {
+        font-size: 0.6875rem;
+        position: relative;
+        padding-block: 18px;
+        z-index: 1;
+
+        &:hover {
+          &::before {
+            height: calc(100% - 1rem);
+            opacity: 1;
+          }
+        }
+  
+        &::before {
+          content: "";
+          position: absolute;
+          background-color: var(--lightGreen);
+          width: calc(100% + 2.5rem);
+          height: 0;
+          border-radius: 2rem;
+          opacity: 0;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          transition: all 350ms ease;
+          z-index: -1;
+        }
+      }
+    }
+  }
+
+  @media only screen and (min-width: 1024px) {
+    max-width: 1392px;
+  }
+}

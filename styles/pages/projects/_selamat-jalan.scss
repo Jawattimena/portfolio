@@ -1,0 +1,74 @@
+body.selamat-jalan {
+  .extra-text {
+    margin-top: -10px;
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #828c81;
+    font-weight: 300;
+  }
+
+  .spinner {
+    figure {
+      width: 100%;
+
+      img {
+        background-color: var(--beige);
+        height: 400px;
+        padding-block: 2rem;
+        object-fit: contain;
+      }
+    }
+  }
+
+  .cards-prototype {
+    row-gap: 10px;
+
+    figure {
+      border-radius: 13px;
+      background-color: var(--beige);
+      padding: 45px 70px;
+
+      img {
+        border-radius: 0;
+      }
+    }
+
+    span {
+      margin-bottom: 20px;
+      font-size: 12px;
+      font-weight: 300;
+      opacity: 0.6;
+      text-transform: uppercase;
+    }
+  }
+
+  .cards-list {
+    line-height: 2rem;
+    font-weight: 300;
+    padding-top: 38px;
+  }
+
+  @media only screen and (min-width: 1024px) {
+    .cards-prototype {
+      span {
+        margin-bottom: 40px;
+      }
+    }
+    
+    .map-final {
+      .img-wrap {
+        overflow: hidden;
+        border-radius: 15px;
+      }
+    }
+
+    .cards-final {
+      height: 800px;
+    }
+  }
+
+  #presentationVideo {
+    cursor: pointer;
+  }
+}

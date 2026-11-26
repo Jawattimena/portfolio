@@ -1,0 +1,19 @@
+body.deel-de-duif {
+  .concept {
+    figure {
+      width: 100%;
+
+      &.logo {
+        img {
+          padding-block: 2rem;
+          object-fit: contain;
+        }
+      }
+
+      img {
+        height: 350px;
+        background-color: #FFFFFF;
+      }
+    }
+  }
+}
