@@ -47,14 +47,4 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 
-function openVenster() {
-  const popup = window.open(
-    '/projecten/basiswebsite/ikea.html',
-    'MijnVenster',
-    'width=414,height=896,left=100,top=100,resizable=yes'
-  );
-  
-  // Optioneel: focus op het nieuwe venster
-  if (popup) popup.focus();
-}
 
