@@ -1,0 +1,425 @@
+/* =========================================
+   WEEKLY NERD — STYLESHEET
+   Gebaseerd op base stylesheet + dashboard
+========================================= */
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url(/fonts/Satoshi-Variable.ttf);
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    font-style: italic;
+    src: url(/fonts/Satoshi-VariableItalic.ttf);
+}
+
+@font-face {
+    font-family: 'Clash-Display';
+    src: url(/fonts/ClashDisplay-Variable.ttf);
+}
+
+:root {
+    color-scheme: light dark;
+
+    /* ── Kleuren ── */
+    --font-color:           light-dark(#000, #fff);
+    --font-muted:           light-dark(#5f6672, #888);
+    --bg-color:             light-dark(#f5f7fb, #0f0f11);
+    --surface:              light-dark(#ffffff, #080808);
+    --button-background:    light-dark(#f0f3f8, #151518);
+    --border:               light-dark(#d6dde7, #1a1a1a);
+    --accent:               light-dark(#6d28d9, #8f5cff);
+    --code-bg:              var(--surface);
+    --code-color:           light-dark(#000, #fff);
+    --button-hover-border:  light-dark(rgba(109, 126, 153, 0.24), rgba(255,255,255,0.08));
+
+    /* ── Typografie ── */
+    --font-body:            'Satoshi', sans-serif;
+    --font-display:         'Clash-Display', sans-serif;
+    --font-mono:            'Courier New', Courier, monospace;
+
+    --font-base:            1rem;
+    --font-sm:              calc(var(--font-base) * 0.8);
+    --font-md:              calc(var(--font-base) * 1.1);
+    --font-h1:              calc(var(--font-base) * 4.5);
+    --font-h2:              calc(var(--font-base) * 1.8);
+    --font-h3:              calc(var(--font-base) * 1.3);
+
+    --font-weight-regular:  400;
+    --font-weight-medium:   500;
+    --font-weight-semibold: 600;
+
+    /* ── Afstanden ── */
+    --gap:                  1rem;
+    --gap-sm:               calc(var(--gap) * 0.5);
+    --gap-lg:               calc(var(--gap) * 2);
+    --gap-xl:               calc(var(--gap) * 3);
+    --gap-xxl:               calc(var(--gap) * 5);
+
+    /* ── Borders & Radius ── */
+    --radius:               .8rem;
+    --radius-sm:            calc(var(--radius) / 2);
+    --radius-lg:            calc(var(--radius) * 1.5);
+
+    /* ── Schaduwen ── */
+    --dropshadow: drop-shadow(0px 0px 5px light-dark(rgba(154, 167, 184, 0.22), rgba(8, 8, 8, 0.85)));
+}
+
+
+/* =========================================
+   RESET
+========================================= */
+
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================================
+   BASE
+========================================= */
+
+body {
+    background-color: var(--bg-color);
+    color: var(--font-color);
+    font-family: var(--font-body);
+    font-size: var(--font-base);
+    line-height: 1.75;
+    padding: var(--gap-xl) var(--gap);
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+    margin-bottom: var(--gap);
+}
+
+header h1 {
+    border-top: 1px solid var(--border);
+    padding: var(--gap-lg) 0 var(--gap);
+
+    font-family: var(--font-display);
+    font-size: var(--font-h1);
+    font-weight: var(--font-weight-regular);
+    line-height: 1.1;
+    color: var(--font-color);
+}
+
+.meta-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--gap);
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: var(--font-sm);
+    letter-spacing: 0.05em;
+    color: var(--font-muted);
+    
+
+    .back-button {
+        text-decoration: none;
+        color: var(--font-color);
+        border: solid 1px var(--border);
+        background-color: var(--button-background);
+        padding: .5rem .75rem;
+        border-radius: calc(var(--radius) / 1.5);
+        font-family: var(--font-body);
+        font-size: var(--font-base);
+        cursor: pointer;
+        transition:
+            background-color .2s ease,
+            border-color .2s ease,
+            transform .2s ease;
+        
+        &:hover {
+            background-color: var(--surface);
+            border-color: var(--button-hover-border);
+            transform: translateY(-2px);
+        }
+    }
+}
+
+.meta {
+    font-family: var(--font-body);
+    font-size: var(--font-sm);
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    color: var(--font-muted);
+    margin-top: var(--gap);
+}
+
+
+/* =========================================
+   INTRO
+========================================= */
+
+.intro {
+    font-size: var(--font-md);
+    color: var(--font-color);
+    margin-bottom: var(--gap-xl);
+    padding-left: var(--gap);
+    border-left: 1px solid var(--border);
+}
+
+
+/* =========================================
+   SECTIONS & KOPPEN
+========================================= */
+
+section {
+    border-left: 1px solid var(--border);
+    padding-left: var(--gap);
+    margin-bottom: var(--gap-xxl);
+
+    &:last-of-type {
+        border-left: none;
+        padding-left: 0;
+    }
+}
+
+h2 {
+    font-family: var(--font-display);
+    font-size: var(--font-h2);
+    font-weight: var(--font-weight-regular);
+    color: var(--font-color);
+    margin-bottom: var(--gap);
+}
+
+h3 {
+    font-family: var(--font-display);
+    font-size: var(--font-h3);
+    font-weight: var(--font-weight-regular);
+    color: var(--font-color);
+    margin-bottom: var(--gap-sm);
+}
+
+p {
+    margin-bottom: var(--gap);
+    color: var(--font-color);
+}
+
+ul,
+ol {
+    margin: var(--gap-sm) 0 var(--gap) var(--gap);
+    color: var(--font-color);
+}
+
+li {
+    margin-bottom: 0.4rem;
+}
+
+
+/* =========================================
+   CODE
+========================================= */
+
+pre {
+    background: var(--code-bg);
+    filter: var(--dropshadow);
+    border: 1px solid var(--border);
+    /* border-left: 3px solid var(--accent); */
+    border-radius: var(--radius-sm);
+    padding: 1.25rem 1.5rem;
+    overflow-x: auto;
+    margin: var(--gap) 0 var(--gap-lg);
+}
+
+code {
+    font-family: var(--font-mono);
+    font-size: 0.88rem;
+    color: var(--code-color);
+    line-height: 1.6;
+}
+
+p code,
+li code {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    padding: 0.1em 0.4em;
+    font-size: 0.85em;
+    color: var(--code-color);
+}
+
+
+/* =========================================
+   RULE DIAGRAM
+========================================= */
+
+.rule-diagram {
+    display: flex;
+    align-items: center;
+    gap: var(--gap);
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 1.25rem 1.5rem;
+    margin: var(--gap) 0 var(--gap-lg);
+    font-family: var(--font-base);
+    font-size: var(--font-base);
+    color: var(--font-color);
+    filter: var(--dropshadow);
+}
+
+.rule-diagram span {
+    color: var(--font-muted);
+}
+
+
+/* =========================================
+   BASELINE CARDS
+========================================= */
+
+.baseline-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap);
+    margin-top: var(--gap);
+}
+
+.baseline-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+    box-shadow: var(--shadow);
+    margin-bottom: var(--gap);
+    filter: var(--dropshadow);
+    
+    h3 {
+    font-family: var(--font-base);
+    font-weight: bolder;
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+    /* text-transform: uppercase; */
+    /* color: var(--accent); */
+    margin-bottom: var(--gap-sm);
+    }
+
+    p {
+    font-size: 0.9rem;
+    margin: 0;
+    color: var(--font-color);
+}}
+
+
+/* =========================================
+   TIP BLOCK
+========================================= */
+
+.tip {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: var(--gap) 1.25rem;
+    margin: var(--gap) 0;
+    font-size: 0.95rem;
+    color: var(--font-muted);
+    /* max-width: 50%; */
+
+    h4{
+        color: var(--font-color);
+    }
+}
+
+.tip strong {
+    color: var(--font-color);
+}
+
+.tip-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap);
+    margin: var(--gap) 0;
+
+    .tip{
+        margin: 0;
+    }
+}
+
+
+/* =========================================
+   CONCLUSIE
+========================================= */
+
+.conclusion {
+    border-top: 1px solid var(--border);
+    padding-top: var(--gap-lg);
+    margin-top: var(--gap-xl);
+}
+
+ blockquote {
+    margin: var(--gap-lg) 0;
+    padding: var(--gap) 1.5rem;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    border-radius: var(--radius-sm);
+    font-size: 1.1rem;
+    /* font-style: italic; */
+    color: var(--font-color);
+    box-shadow: var(--shadow);
+    font-family: var(--font-display);
+}
+
+
+
+/* =========================================
+   RESOURCES
+========================================= */
+
+.resources h3 {
+    font-family: var(--font-base);
+    font-size: 0.8rem;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--font-muted);
+    margin-bottom: 0.75rem;
+}
+
+.resources a {
+    display: block;
+    color: var(--font-color);
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    text-decoration: none;
+    margin-bottom: 0.4rem;
+    transition: opacity 0.15s ease;
+}
+
+.resources a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
+
+img{
+    /* height: 20rem; */
+    width: 100%;
+    border-radius: var(--radius);
+    border: var(--border) 1px solid;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    margin-top: var(--gap-xl);
+    padding-top: var(--gap);
+    border-top: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--font-muted);
+}
